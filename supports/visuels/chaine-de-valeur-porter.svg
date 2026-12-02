@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" width="1180" height="700" role="img"
+     aria-labelledby="titre desc">
+  <title id="titre">La chaîne de valeur de Porter, transposée à DIGICHEESE</title>
+  <desc id="desc">Quatre activités de soutien en haut — infrastructure, système d'information, gestion
+  des ressources humaines, achats. Cinq activités principales au centre, dans l'ordre du flux —
+  logistique interne, production, logistique externe, commercialisation et vente, services. La marge
+  borde l'ensemble à droite. Chaque case porte sa transposition au cas DIGICHEESE.</desc>
+
+  <style>
+    .titre   { font: 600 21px "Segoe UI", Arial, sans-serif; fill: #1a2b3c; }
+    .sous    { font: 400 14px "Segoe UI", Arial, sans-serif; fill: #5a6b7b; }
+    .bandeau { font: 600 13px "Segoe UI", Arial, sans-serif; fill: #ffffff; letter-spacing: .04em; }
+    .case    { font: 600 15px "Segoe UI", Arial, sans-serif; fill: #1a2b3c; }
+    .dit     { font: 400 12.5px "Segoe UI", Arial, sans-serif; fill: #4a5b6b; }
+    .marge   { font: 600 14px "Segoe UI", Arial, sans-serif; fill: #1a2b3c; }
+    .fleche  { stroke: #8fa3b8; stroke-width: 2; fill: none; }
+    .appui   { stroke: #ffffff; stroke-width: 2; }
+  </style>
+
+  <rect width="1180" height="700" fill="#ffffff"/>
+
+  <text class="titre" x="40" y="44">La chaîne de valeur, appliquée à DIGICHEESE</text>
+  <text class="sous" x="40" y="68">Une activité va en soutien si le client ne paie pas son résultat — si elle rend seulement les autres possibles.</text>
+
+  <!-- Bandeau des activités de soutien -->
+  <rect x="40" y="92" width="1000" height="28" fill="#5a6b7b"/>
+  <text class="bandeau" x="56" y="111">ACTIVITÉS DE SOUTIEN — « ceci rend le reste possible »</text>
+
+  <g class="appui" fill="#eef2f6">
+    <rect x="40"  y="124" width="244" height="118"/>
+    <rect x="292" y="124" width="244" height="118"/>
+    <rect x="544" y="124" width="244" height="118"/>
+    <rect x="796" y="124" width="244" height="118"/>
+  </g>
+  <g>
+    <text class="case" x="54" y="150">Infrastructure</text>
+    <text class="dit"  x="54" y="172">direction, tarifs et remises</text>
+    <text class="dit"  x="54" y="190">décidés par le gérant,</text>
+    <text class="dit"  x="54" y="208">relation au cabinet comptable</text>
+
+    <text class="case" x="306" y="150">Système d'information</text>
+    <text class="dit"  x="306" y="172">base Access de 2014,</text>
+    <text class="dit"  x="306" y="190">poste unique du bureau,</text>
+    <text class="dit"  x="306" y="208">cabinet informatique</text>
+
+    <text class="case" x="558" y="150">Ressources humaines</text>
+    <text class="dit"  x="558" y="172">neuf salariés, un gérant,</text>
+    <text class="dit"  x="558" y="190">aucun entretien formalisé</text>
+
+    <text class="case" x="810" y="150">Achats</text>
+    <text class="dit"  x="810" y="172">les 11 producteurs,</text>
+    <text class="dit"  x="810" y="190">les emballages</text>
+    <text class="dit"  x="810" y="208">— l'amont est ici, pas dans le flux</text>
+  </g>
+
+  <!-- Bandeau des activités principales -->
+  <rect x="40" y="272" width="1000" height="28" fill="#2f6f9f"/>
+  <text class="bandeau" x="56" y="291">ACTIVITÉS PRINCIPALES — « ceci, le client le paie »</text>
+
+  <g class="appui" fill="#e4eef6">
+    <rect x="40"  y="304" width="196" height="188"/>
+    <rect x="240" y="304" width="196" height="188"/>
+    <rect x="440" y="304" width="196" height="188"/>
+    <rect x="640" y="304" width="196" height="188"/>
+    <rect x="840" y="304" width="200" height="188"/>
+  </g>
+  <g>
+    <text class="case" x="54" y="332">Logistique</text>
+    <text class="case" x="54" y="350">interne</text>
+    <text class="dit"  x="54" y="374">réception des</text>
+    <text class="dit"  x="54" y="392">producteurs, pesée,</text>
+    <text class="dit"  x="54" y="410">contrôle, mise en cave</text>
+
+    <text class="case" x="254" y="332">Production</text>
+    <text class="dit"  x="254" y="374">affinage léger,</text>
+    <text class="dit"  x="254" y="392">découpe,</text>
+    <text class="dit"  x="254" y="410">reconditionnement,</text>
+    <text class="dit"  x="254" y="428">colisage</text>
+
+    <text class="case" x="454" y="332">Logistique</text>
+    <text class="case" x="454" y="350">externe</text>
+    <text class="dit"  x="454" y="374">préparation des</text>
+    <text class="dit"  x="454" y="392">expéditions, tournées,</text>
+    <text class="dit"  x="454" y="410">enlèvement par le</text>
+    <text class="dit"  x="454" y="428">transporteur à 15 h 30</text>
+
+    <text class="case" x="654" y="332">Commercialisation</text>
+    <text class="case" x="654" y="350">et vente</text>
+    <text class="dit"  x="654" y="374">prise de commande,</text>
+    <text class="dit"  x="654" y="392">tarifs, remises</text>
+
+    <text class="case" x="854" y="332">Services</text>
+    <text class="dit"  x="854" y="374">retrait au quai,</text>
+    <text class="dit"  x="854" y="392">traitement des</text>
+    <text class="dit"  x="854" y="410">réclamations et</text>
+    <text class="dit"  x="854" y="428">des retours</text>
+  </g>
+
+  <!-- Sens du flux -->
+  <path class="fleche" d="M50 512 H1030" marker-end="url(#pointe)"/>
+  <defs>
+    <marker id="pointe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8fa3b8"/>
+    </marker>
+  </defs>
+  <text class="sous" x="40" y="536">Le flux va de la réception du produit à sa remise au client — c'est l'ordre de lecture d'un processus.</text>
+
+  <!-- Marge -->
+  <rect x="1050" y="124" width="86" height="368" fill="#f6f0e4" stroke="#d8c9a8" stroke-width="1.5"/>
+  <text class="marge" x="1066" y="290">Marge</text>
+  <text class="dit" x="1060" y="312">ce que le</text>
+  <text class="dit" x="1060" y="328">client paie</text>
+  <text class="dit" x="1060" y="344">au-delà du</text>
+  <text class="dit" x="1060" y="360">coût des</text>
+  <text class="dit" x="1060" y="376">activités</text>
+
+  <!-- Garde-fou -->
+  <rect x="40" y="566" width="1096" height="102" rx="6" fill="#f7f9fb" stroke="#cdd9e3" stroke-width="1.5"/>
+  <text class="case" x="58" y="594">Le garde-fou : supprimez une activité de soutien, et demandez combien de temps l'entreprise tient.</text>
+  <text class="dit"  x="58" y="618">Une sauvegarde oubliée, une seule copie sur un disque resté sur place, une restauration jamais testée depuis 2019 :</text>
+  <text class="dit"  x="58" y="638">six jours de commandes et de factures à reconstituer, et un client livré à 40 tomes au lieu de 4 le 23 décembre 2025.</text>
+  <text class="dit"  x="58" y="658">Le soutien n'est pas secondaire — il est non payé, ce qui n'est pas la même chose.</text>
+</svg>

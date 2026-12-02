@@ -179,9 +179,9 @@ chose que ce qu'il promet, et qui se démontre. Cinq familles suffisent à faire
 leur criticité (AMDEC)**, dont la variante anglo-saxonne pour les processus est la **PFMEA** (analyse
 des modes de défaillance d'un processus) : pour chaque étape, quel mode de défaillance existe, quel
 effet il produit, quelle en est la cause, et comment — ou si — on le détecte. Le dernier point est le
-plus utile : une défaillance que personne ne détecte est celle qui coûte. L'**ISO 31000** apporte le
-vocabulaire du risque — source, événement, conséquence —, et sert à écrire la vulnérabilité de façon
-qu'un tiers puisse la contester.
+plus utile : une défaillance que personne ne détecte est celle qui coûte. L'**ISO** (Organisation
+internationale de normalisation) **31000** apporte le vocabulaire du risque — source, événement,
+conséquence —, et sert à écrire la vulnérabilité de façon qu'un tiers puisse la contester.
 
 **Ce que ce module ne fait pas** : il ne cote pas les vulnérabilités. Pas de gravité, pas de
 criticité, pas de note. Une vulnérabilité se prouve d'abord ; le classement viendra en M04, et

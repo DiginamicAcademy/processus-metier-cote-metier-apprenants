@@ -77,8 +77,12 @@ Trois précisions qui évitent les contresens les plus fréquents :
 - **Un processus n'a pas besoin d'être écrit pour exister.** Chez DIGICHEESE, la préparation des
   colis existe tous les jours à l'atelier ; ce qui n'existe pas, c'est sa description.
 
-Ce vocabulaire est normé. Les définitions de « processus », « procédure » et « activité » sont celles
-du vocabulaire d'**ISO** (Organisation internationale de normalisation) **9000:2015** ; l'« approche
+Ce vocabulaire est normé. Le tableau ci-dessus **reformule** — il ne cite pas mot pour mot — les
+définitions de « processus », « procédure » et « activité » du vocabulaire d'**ISO** (Organisation
+internationale de normalisation) **9000:2015**. Le texte de cette norme n'est pas librement
+consultable : les formulations retenues sont celles qui servent le propos du cours, et les tests de
+reconnaissance sont les nôtres, pas ceux de la norme. Ce que le cours doit à la norme est la
+distinction elle-même, pas la lettre de ses définitions. L'« approche
 processus » est décrite par **ISO 9001:2015 § 4.4**, qui demande de considérer l'organisme comme un
 ensemble de processus en interaction plutôt que comme une juxtaposition de services. Retenez-en
 l'essentiel pour ce cours : *ce qui est corrélé à quoi* prime sur *qui dépend de qui*.
@@ -128,6 +132,13 @@ Ce qu'elle apprend en une page, et qu'aucun organigramme ne dit :
 
 Ce qu'elle ne dit pas — et c'est ce qui rend M02 nécessaire : qui fait quoi, dans quel ordre, avec
 quelles ruptures. La chaîne de valeur situe ; elle ne décrit pas.
+
+La planche **`chaine-de-valeur-porter.svg`** donne les deux familles d'un coup d'œil, avec la
+transposition DIGICHEESE case par case ; elle est projetée ici et reprise pendant la démonstration.
+Deux règles de lecture suffisent à la tenir : les **cinq activités principales** se lisent dans
+l'ordre du flux, de la réception du produit à sa remise au client ; les **quatre activités de
+soutien** se lisent en appui, chacune servant plusieurs activités principales à la fois — c'est
+pourquoi elles se traitent une fois pour toutes.
 
 ### 4. Pourquoi partir des acteurs et des flux réels
 

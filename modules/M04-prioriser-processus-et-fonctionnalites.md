@@ -106,7 +106,7 @@ Les deux ne disent pas la même chose et ne se remplacent pas. La criticité est
 
 La matrice de criticité reprend le principe de l'analyse de risque (**ISO**, Organisation internationale
 de normalisation, **31000:2018**) : on croise une gravité et une probabilité, et on ne traite pas de la
-même façon ce qui arrive tous les jours et ce qui arrive une fois par an. L'ajout d'une division par la maîtrise actuelle est une commodité de ce cours : elle évite de classer haut ce qui casse souvent mais que quelqu'un rattrape déjà à la main.
+même façon ce qui arrive tous les jours et ce qui arrive une fois par an. L'ajout d'une division par la maîtrise actuelle est, lui, **un écart assumé à la norme** : ISO 31000 croise une gravité et une probabilité, elle ne divise pas. Ce cours l'ajoute parce qu'elle évite de classer haut ce qui casse souvent mais que quelqu'un rattrape déjà à la main — c'est une commodité pédagogique, elle se dit à voix haute et elle ne se réclame pas de la norme.
 
 **Faut-il chiffrer ?** C'est un choix, et il se dit. Noter chaque critère de 1 à 3 rend la grille calculable et les désaccords visibles ; ne pas noter oblige à écrire la raison de chaque rang. Les deux se défendent. Le seul cas qui ne se défend pas est le mélange : des notes dans les cellules, et un classement décidé à côté.
 
@@ -152,6 +152,10 @@ La liste des besoins exprimés que vous avez en main est volontairement **sans h
 | une règle de gestion (qui a le droit de faire quoi, sur quoi) | une contrainte qui s'applique à plusieurs fonctionnalités, pas une ligne de plus |
 | une exigence de qualité ou de sécurité (lisibilité, masquage, sauvegarde) | une exigence non fonctionnelle, rattachée au processus qu'elle protège |
 | un souhait sans porteur ni échéance | rien, tant que personne ne l'a arbitré — et c'est une question ouverte, pas un vide à combler |
+
+Ces quatre natures sont un **repère de séance**, pas une classification normée : aucune des sources de
+ce cours ne les nomme ainsi. Elles servent à trier une liste en atelier et à dire à voix haute ce qu'une
+ligne n'est pas — rien de plus, et cela se dit quand la question vient.
 
 La transformation se fait avec trois questions, dans cet ordre : **qui** fait l'action ? **sur quoi** porte-t-elle ? **à quoi verra-t-on que c'est réussi ?** Une phrase qui ne répond pas aux trois n'est pas encore une fonctionnalité, c'est un besoin — et un besoin se discute, alors qu'une fonctionnalité se teste.
 
@@ -277,7 +281,7 @@ Un donneur d'ordre ne discute pas un classement dont il a entendu les critères 
 
 ## 8. Restitution et débriefing (15 min)
 
-Les sous-groupes qui exposent disposent de deux minutes chacun — les critères annoncés, le classement, et la ligne dont ils sont le moins sûr —, et les autres réagissent. La ligne dont on est le moins sûr est celle qui apprend le plus : elle indique où le raisonnement s'arrête.
+**Deux sous-groupes exposent, sept minutes chacun** — désignés à la fin de l'atelier, et ce sont deux groupes aux classements divergents qui sont choisis, pas deux groupes d'accord. Les sept minutes se découpent ainsi : **deux minutes d'exposé** — les critères annoncés, le classement, et la ligne dont ils sont le moins sûr —, puis **cinq minutes de réactions et de corrigé commenté** avec la salle. La ligne dont on est le moins sûr est celle qui apprend le plus : elle indique où le raisonnement s'arrête. Les groupes qui n'exposent pas ne sont pas pour autant spectateurs : leurs trois questions du § 7 sont ce qu'ils viennent poser.
 
 Un exemple de cahier des charges est ensuite comparé sur **deux processus** du cas, avec un cas de **fonctionnalité orpheline volontairement laissé visible** : une fonctionnalité priorisée que rien ne rattache à un processus. L'objectif est de montrer ce que ça coûte, pas de le cacher.
 

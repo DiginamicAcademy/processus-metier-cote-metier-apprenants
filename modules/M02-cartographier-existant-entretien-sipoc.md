@@ -95,6 +95,11 @@ sorties, clients) tient sur **une page** et se lit en cinq colonnes :
 | Sorties | ce qui sort : un colis étiqueté, un bon, une facture, une information | un état de l'application |
 | Clients | qui reçoit la sortie — **souvent en interne** : l'atelier est le client du bureau | seulement le client final |
 
+La borne de **4 à 7 étapes** est un choix pédagogique de ce cours, pas une prescription des deux
+sources citées : elles décrivent les cinq colonnes sans imposer de nombre. Elle force à nommer des
+étapes qui changent d'état, là où un SIPOC à vingt lignes recopie la procédure. Cette borne s'annonce
+à voix haute quand la question vient.
+
 Le point à retenir est la dernière ligne : dans une très petite entreprise (TPE), le client d'un
 processus est presque toujours le collègue d'à côté. Au bureau de DIGICHEESE, on prend une commande
 pour l'atelier, qui prépare pour le livreur, qui livre pour le client : plusieurs « clients » pour un
