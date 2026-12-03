@@ -61,7 +61,7 @@ traitera donc après les processus métier ». Que répond le module ? *(1 bonne
 
 ## Q3 — Ce que la chaîne de valeur apprend · ★★ moyen
 
-*Module M01 — § 3 et démonstration du § 4*
+*Module M01 — § 3 et démonstration (section non numérotée du module)*
 
 **Énoncé.** La démo trace la chaîne de valeur de DIGICHEESE : réception en cave, préparation des colis,
 tournée et facturation en activités principales ; sauvegarde, administration des comptes et gestion du

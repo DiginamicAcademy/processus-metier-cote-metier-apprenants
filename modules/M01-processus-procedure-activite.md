@@ -134,7 +134,8 @@ Ce qu'elle ne dit pas — et c'est ce qui rend M02 nécessaire : qui fait quoi, 
 quelles ruptures. La chaîne de valeur situe ; elle ne décrit pas.
 
 La planche **`chaine-de-valeur-porter.svg`** donne les deux familles d'un coup d'œil, avec la
-transposition DIGICHEESE case par case ; elle est projetée ici et reprise pendant la démonstration.
+transposition DIGICHEESE case par case ; elle est fournie avec ce support et sert de référence
+pendant la démonstration.
 Deux règles de lecture suffisent à la tenir : les **cinq activités principales** se lisent dans
 l'ordre du flux, de la réception du produit à sa remise au client ; les **quatre activités de
 soutien** se lisent en appui, chacune servant plusieurs activités principales à la fois — c'est

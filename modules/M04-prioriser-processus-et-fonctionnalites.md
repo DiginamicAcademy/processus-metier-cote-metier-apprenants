@@ -263,6 +263,8 @@ L'atelier a deux temps, et l'ordre compte : la grille d'abord, la table ensuite.
 
 **Deux points de méthode, pas de recette.** Le processus que votre sous-groupe a retenu au retour sur la journée 1 reste le vôtre : la grille sert à le situer parmi les autres, pas à le remplacer. Et l'atelier n'est pas noté — il nourrit le dossier de M06, où la même table sera reprise et lue avec la grille de notation.
 
+La trame des deux pièces est un support à part : elle dit ce que chaque colonne doit tenir — les critères et leur rang d'un côté, les quatre colonnes de la table de l'autre —, elle ne classe pas, et elle ne formule aucune fonctionnalité à votre place.
+
 ## 7. Défendre la grille en cinq minutes — la grille d'écoute de la restitution
 
 Cette grille est celle qu'on suit pendant la restitution et le débriefing (§ 8). En restitution, l'exposé tient en deux minutes : c'est l'ordre des cinq moments qu'on suit, pas leur minutage.

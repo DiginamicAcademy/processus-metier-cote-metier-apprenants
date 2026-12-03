@@ -14,6 +14,8 @@ trames. Les corrigés des ateliers sont communiqués en séance.
 | `modules/` | Les six modules du cours, M01 à M06 |
 | `cas-digicheese/` | Les six pièces du dossier de cas DIGICHEESE (`00`, `01`, `02`, `05`, `06`, `07`) |
 | `supports/` | La fiche mémo BPMN et les six trames d'atelier — détaillées plus bas |
+| `supports/visuels/` | Les visuels du cours — la planche de la chaîne de valeur de Porter (`chaine-de-valeur-porter.svg`), citée par M01 |
+| `evaluation/` | L'évaluation du cours — le QCM de fin de cours dans sa version remise en séance (`QCM-P1-APPRENANTS.md`) |
 | `diginamic.config.json` | La fiche du cours : titre, année, contact pédagogique |
 
 Le dossier de cas se lit dans l'ordre de ses numéros. Les pièces `03`, `04` et `08` n'en font pas
